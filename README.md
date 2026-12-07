@@ -16,3 +16,8 @@ With a fixed budget of **50 prebunked users (5%)**, our genetic algorithm evolve
 Install the required Python packages:
 ```bash
 pip install numpy scipy networkx matplotlib
+```
+
+https://github.com/user-attachments/assets/74f82e63-97cd-478d-a60c-4d041909dd65
+
+
